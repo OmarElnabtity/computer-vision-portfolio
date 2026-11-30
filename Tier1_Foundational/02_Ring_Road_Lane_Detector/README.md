@@ -8,13 +8,12 @@ A classical, explainable lane-marking detector for Cairo Ring-Road-style dashcam
 
 ## Result
 
-<!-- TODO: replace with the numbers printed by your own runs -->
-Both lanes detected in **X%** of frames (day clip) vs **Y%** (night clip) · Lane-departure warnings in **Z** frames
+Both lanes detected in *78%** of frames (day clip) vs **55.4%** (night clip) · Lane-departure warnings in **0** frames
 
 | Clip | Frames | Both lanes detected | Warning frames |
 |---|---|---|---|
-| Day | | | |
-| Night | | | |
+| Day | 303 | 78% | 0 |
+| Night | 249 | 55.4% | 0 |
 
 ## Pipeline
 
@@ -82,8 +81,8 @@ Don't commit API keys, passwords or personal data. Dashcam footage shows license
 
 ## What I learned
 
-<!-- TODO: your own two-sentence reflection. -->
+Lane detection is very sensitive to ROI dimension changes, which should be adjusted based on the camera position, angle and road nature. Detection of the lane separator might confuse the model as it is not one continuous line but can be overcome by lowering the sensitivity of edges.
 
 ## Built with
 
-Python · OpenCV · NumPy · Matplotlib — CSE381 Computer Vision, MSA University
+Python · OpenCV · NumPy · Matplotlib — Computer Vision, MSA University
